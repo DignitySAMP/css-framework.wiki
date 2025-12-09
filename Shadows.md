@@ -22,7 +22,7 @@ To add a shadow to an element, use the following macros:
 
 Directional shadows allow you to apply **horizontal or vertical-only shadows**.  
 
-### Horizontal Shadows (X-axis)
+### Horizontal
 
 | Class           | CSS Result                   |
 |-----------------|-----------------------------|
