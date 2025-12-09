@@ -1,5 +1,3 @@
-## Borders
-
 This border module provides a full set of border utilities including width, sides, axes, and border-radius. All border-width classes default to `solid` style, but you can override using `border-style-{style}` classes.  
 
 **Available sizes:**
