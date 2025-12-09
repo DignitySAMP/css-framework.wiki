@@ -40,20 +40,3 @@ You may use numeric keys or macros (`sm`, `md`, `lg`, etc.), similar to Tailwind
 | 8   | xlg    | 32px       | 2rem        | `padding: 2rem;` / `margin: 2rem;` |
 | 10  | —      | 40px       | 2.5rem      | `padding: 2.5rem;` / `margin: 2.5rem;` |
 | 12  | xxlg   | 48px       | 3rem        | `padding: 3rem;` / `margin: 3rem;` |
-
----
-
-## Examples
-
-```html
-<div class="p-4">
-    Padding on all sides (top, left, right, bottom)
-
-</div>
-<div class="mx-2 my-sm">Horizontal and vertical margin of 0.5rem/8px (using both keys and macros)
-
-</div>
-<div class="px-lg py-1">
-    Horizontal padding of 1.5rem/24px & vertical padding of 0.25rem / 4px
-</div>
-```
