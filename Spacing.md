@@ -23,7 +23,7 @@ There are a handful of utilities for spacing (using padding and margin). You can
 
 ---
 
-### Available values
+## Available values
 
 Each key maps to a specific `rem` value (and corresponding pixel value).  
 You may use numeric keys or macros (`sm`, `md`, `lg`, etc.), similar to Tailwind CSS.
@@ -43,7 +43,7 @@ You may use numeric keys or macros (`sm`, `md`, `lg`, etc.), similar to Tailwind
 
 ---
 
-### Examples
+## Examples
 
 ```html
 <div class="p-4">
