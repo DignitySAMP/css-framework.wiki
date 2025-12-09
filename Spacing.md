@@ -1,5 +1,3 @@
-# Spacing Utilities
-
 There are a handful of utilities for spacing (using padding and margin). You can easily manipulate spacing horizontally, vertically, or all around. Macros such as `-auto` allow automatic centering behavior.
 
 ---
