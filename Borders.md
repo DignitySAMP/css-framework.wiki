@@ -69,13 +69,13 @@ Or directionally:
 | `sm`       | 0.25rem    | 4px        |
 | `md`       | 0.375rem   | 6px        |
 | `lg`       | 0.5rem     | 8px        |
-| `xl`       | 0.875rem   | 14px       |
-| `2xl`      | 1rem       | 16px       |
-| `3xl`      | 1.125rem   | 18px       |
-| `4xl`      | 1.25rem    | 20px       |
-| `5xl`      | 1.5rem     | 24px       |
-| `6xl`      | 1.75rem    | 28px       |
-| `7xl`      | 2rem       | 32px       |
+| `xlg`       | 0.875rem   | 14px       |
+| `2xlg`      | 1rem       | 16px       |
+| `3xlg`      | 1.125rem   | 18px       |
+| `4xlg`      | 1.25rem    | 20px       |
+| `5xlg`      | 1.5rem     | 24px       |
+| `6xlg`      | 1.75rem    | 28px       |
+| `7xlg`      | 2rem       | 32px       |
 
 
 ---
