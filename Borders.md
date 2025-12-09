@@ -61,7 +61,7 @@ Or directionally:
 | `rounded-full`       | fully rounded (circle)                    |
 | `rounded-none`       | no rounding                               |
 
-### Radius sizes:
+### Radius sizes
 
 | Class       | Value (rem) | Value (px) |
 |------------|------------|------------|
