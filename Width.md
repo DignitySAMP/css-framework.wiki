@@ -1,22 +1,34 @@
-The width module contains macros for width manipulation. You can apply width using fixed rem-based values (`xxs` => `xxxlg`)
+The width module contains macros for width manipulation. You can apply width using fixed rem-based values or functional macros.
 
-| Width  | Value (rem) | Value (px) | CSS |
-|--------|-------------|------------|-----|
-| xxs    | 0.5rem      | 8px        | `width: 0.5rem;` |
-| xs     | 1rem        | 16px       | `width: 1rem;` |
-| sm     | 1.5rem      | 24px       | `width: 1.5rem;` |
-| md     | 2rem        | 32px       | `width: 2rem;` |
-| lg     | 2.5rem      | 40px       | `width: 2.5rem;` |
-| xlg    | 3rem        | 48px       | `width: 3rem;` |
-| xxlg   | 3.5rem      | 56px       | `width: 3.5rem;` |
-| xxxlg  | 4rem        | 64px       | `width: 4rem;` |
+---
 
-Or additionally, use functional macros (`full`, `fit`, `max`, `screen`, `auto`).
+## Keys
 
-| Macro  | CSS |
-|--------|------|
-| full   | `width: 100%;` |
-| fit    | `width: fit-content;` |
-| max    | `width: max-content;` |
-| screen | `width: 100vw;` |
-| auto | `width: auto;` |
+| Key  | Value (rem) | Approx (px) | CSS |
+|--------|------------|------------|-----|
+| `w-2xs` | 15rem      | 240px      | `width: 15rem;` |
+| `w-xs`  | 30rem      | 480px      | `width: 30rem;` |
+| `w-sm`  | 35rem      | 560px      | `width: 35rem;` |
+| `w-md`  | 40rem      | 640px      | `width: 40rem;` |
+| `w-lg`  | 45rem      | 720px      | `width: 45rem;` |
+| `w-xlg` | 50rem      | 800px      | `width: 50rem;` |
+| `w-2xlg`| 55rem      | 880px      | `width: 55rem;` |
+| `w-3xlg`| 60rem      | 960px      | `width: 60rem;` |
+| `w-4xlg`| 65rem      | 1040px     | `width: 65rem;` |
+| `w-5xlg`| 70rem      | 1120px     | `width: 70rem;` |
+| `w-6xlg`| 75rem      | 1200px     | `width: 75rem;` |
+| `w-7xlg`| 80rem      | 1280px     | `width: 80rem;` |
+
+> Corresponding `min-width` and `max-width` classes are also available through `min-w-{key}` or `max-w-{key}` respectively.
+
+---
+
+## Macros
+
+| Class    | CSS |
+|----------|-----|
+| `w-full` | `width: 100%;` |
+| `w-fit`  | `width: fit-content;` |
+| `w-max`  | `width: max-content;` |
+| `w-screen` | `width: 100vw;` |
+| `w-auto` | `width: auto;` |
