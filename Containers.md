@@ -13,11 +13,9 @@ Containers provide fixed maximum widths for structuring page layouts. Each conta
 | `container-xxlg` | 1536px | `max-width: 1536px; margin-left: auto; margin-right: auto; padding-left: 1rem; padding-right: 1rem;` |
 
 
-### Width
+## Width
 
-You can apply width using fixed rem-based values (`xxs` → `xxxlg`) or functional macros (`full`, `fit`, `max`, `screen`).
-
-#### Values
+You can apply width using fixed rem-based values (`xxs` => `xxxlg`)
 
 | Width  | Value (rem) | Value (px) | CSS |
 |--------|-------------|------------|-----|
@@ -30,7 +28,8 @@ You can apply width using fixed rem-based values (`xxs` → `xxxlg`) or function
 | xxlg   | 3.5rem      | 56px       | `width: 3.5rem;` |
 | xxxlg  | 4rem        | 64px       | `width: 4rem;` |
 
-#### Macros
+Or additionally, use functional macros (`full`, `fit`, `max`, `screen`).
+
 
 | Macro  | CSS |
 |--------|------|
