@@ -1,52 +1,83 @@
-This border module provides a full set of border utilities including size, and border-radius. All border-width classes default to `solid` style, but you can override using `border-style-{style}` classes.  
-
-**Available sizes:**
-
-| Macro | Value (rem) | Value (px) |
-|-------|-------------|------------|
-| sm    | 0.125rem    | 2px        |
-| md    | 0.25rem     | 4px        |
-| lg    | 0.5rem      | 8px        |
-| xl    | 1rem        | 16px       |
+This border module provides a full set of border utilities including **border width** and **border-radius**. All border-width classes default to `solid` style, but you can override using `border-style-{style}` classes.  
 
 ---
 
-### border-style
+## border-size
 
-| Class | Result | CSS |
-|-------|--------|-----|
-| `border-style-solid` | solid | `border-style: solid;` |
-| `border-style-dashed` | dashed | `border-style: dashed;` |
-| `border-style-dotted` | dotted | `border-style: dotted;` |
-| `border-style-double` | double | `border-style: double;` |
-| `border-style-none` | none | `border-style: none;` |
+All classes default to `solid` style.
 
-*Note: All `border-{width}` classes default to `solid`.*
+| Class       | Value |
+|------------|-------|
+| `border-0`  | 0px   |
+| `border-1`  | 1px   |
+| `border-2`  | 2px   |
+| `border-3`  | 3px   |
+| `border-4`  | 4px   |
+| `border-5`  | 5px   |
+| `border-6`  | 6px   |
+| `border-8`  | 8px   |
+| `border-10` | 10px  |
+| `border-12` | 12px  |
+| `border-14` | 14px  |
+| `border-16` | 16px  |
+
+Or directionally:
+
+| Class         | Result                        |
+|---------------|-------------------------------|
+| `border-x-{width}` | left + right               |
+| `border-y-{width}` | top + bottom               |
+| `border-t-{width}` | top only                   |
+| `border-b-{width}` | bottom only                |
+| `border-l-{width}` | left only                  |
+| `border-r-{width}` | right only                 |
+
+> Replace `{width}` with any value from the widths list above.
 
 ---
 
-### border-size
+## border-style
 
-| Class | Result | CSS |
-|-------|--------|-----|
-| `border-{width}` | all sides | `border-width: {width}px; border-style: solid;` |
-| `border-x-{width}` | left + right | `border-left-width: {width}px; border-right-width: {width}px; border-style: solid;` |
-| `border-y-{width}` | top + bottom | `border-top-width: {width}px; border-bottom-width: {width}px; border-style: solid;` |
-| `border-t-{width}` | top only | `border-top-width: {width}px; border-style: solid;` |
-| `border-b-{width}` | bottom only | `border-bottom-width: {width}px; border-style: solid;` |
-| `border-l-{width}` | left only | `border-left-width: {width}px; border-style: solid;` |
-| `border-r-{width}` | right only | `border-right-width: {width}px; border-style: solid;` |
-
-**Available widths:** `0, 1, 2, 3, 4, 5, 6, 8` (px)
+| Class                   | CSS Result         |
+|--------------------------|-----------------|
+| `border-style-solid`     | `border-style: solid;`   |
+| `border-style-dashed`    | `border-style: dashed;`  |
+| `border-style-dotted`    | `border-style: dotted;`  |
+| `border-style-double`    | `border-style: double;`  |
+| `border-style-none`      | `border-style: none;`    |
 
 ---
 
-### border-radius
+## border-radius
 
-| Class | Result | CSS |
-|-------|--------|-----|
-| `rounded-{size}` | all corners | `border-radius: {value};` |
-| `rounded-t-{size}` | top-left + top-right | `border-top-left-radius: {value}; border-top-right-radius: {value};` |
-| `rounded-b-{size}` | bottom-left + bottom-right | `border-bottom-left-radius: {value}; border-bottom-right-radius: {value};` |
-| `rounded-l-{size}` | top-left + bottom-left | `border-top-left-radius: {value}; border-bottom-left-radius: {value};` |
-| `rounded-r-{size}` | top-right + bottom-right | `border-top-right-radius: {value}; border-bottom-right-radius: {value};` |
+
+| Class                | Result                                   |
+|---------------------|------------------------------------------|
+| `rounded-{size}`     | all corners                               |
+| `rounded-t-{size}`  | top-left + top-right                      |
+| `rounded-b-{size}`  | bottom-left + bottom-right                |
+| `rounded-l-{size}`  | top-left + bottom-left                     |
+| `rounded-r-{size}`  | top-right + bottom-right                   |
+| `rounded-full`       | fully rounded (circle)                    |
+| `rounded-none`       | no rounding                               |
+
+### Radius sizes:
+
+| Class       | Value (rem) | Value (px) |
+|------------|------------|------------|
+| `2xs`      | 0.125rem   | 2px        |
+| `sm`       | 0.25rem    | 4px        |
+| `md`       | 0.375rem   | 6px        |
+| `lg`       | 0.5rem     | 8px        |
+| `xl`       | 0.875rem   | 14px       |
+| `2xl`      | 1rem       | 16px       |
+| `3xl`      | 1.125rem   | 18px       |
+| `4xl`      | 1.25rem    | 20px       |
+| `5xl`      | 1.5rem     | 24px       |
+| `6xl`      | 1.75rem    | 28px       |
+| `7xl`      | 2rem       | 32px       |
+
+
+---
+
+**Note:** All `border-{width}` classes default to `solid`. You can override the style using `border-style-{style}` classes.
