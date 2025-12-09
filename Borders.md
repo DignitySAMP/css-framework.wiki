@@ -1,4 +1,4 @@
-This border module provides a full set of border utilities including width, sides, axes, and border-radius. All border-width classes default to `solid` style, but you can override using `border-style-{style}` classes.  
+This border module provides a full set of border utilities including size, and border-radius. All border-width classes default to `solid` style, but you can override using `border-style-{style}` classes.  
 
 **Available sizes:**
 
@@ -11,7 +11,7 @@ This border module provides a full set of border utilities including width, side
 
 ---
 
-### Border Style Classes
+### border-style
 
 | Class | Result | CSS |
 |-------|--------|-----|
@@ -25,7 +25,7 @@ This border module provides a full set of border utilities including width, side
 
 ---
 
-### Border Width Classes
+### border-size
 
 | Class | Result | CSS |
 |-------|--------|-----|
@@ -41,7 +41,7 @@ This border module provides a full set of border utilities including width, side
 
 ---
 
-### Border Radius Classes
+### border-radius
 
 | Class | Result | CSS |
 |-------|--------|-----|
